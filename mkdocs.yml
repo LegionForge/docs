@@ -102,17 +102,6 @@ nav:
       - Security fundamentals: concepts/security-fundamentals.md
       - Glossary: concepts/glossary.md
   - Quickstart: quickstart.md
-  - Framework:
-      - framework/index.md
-      - Getting Started: framework/getting-started.md
-      - Architecture: framework/architecture.md
-      - Security Model: framework/security-model.md
-      - Configuration: framework/configuration.md
-      - Database: framework/database.md
-      - Gateway & API: framework/gateway.md
-      - Connectors: framework/connectors.md
-      - Threat Events: framework/threat-events.md
-      - API Reference: framework/api-reference.md
   - Guardian:
       - guardian/index.md
       - Architecture: guardian/architecture.md
@@ -126,20 +115,31 @@ nav:
       - Project security inventory: security/project-inventory.md
   - Tools:
       - tools/index.md
+      - dev-rig: tools/dev-rig.md
+  - Apps:
+      - apps/index.md
+      - Jeli: apps/jeli.md
+      - ConvoBox: apps/convobox.md
+  - Archived:
+      - archived/index.md
+      - Framework:
+          - framework/index.md
+          - Getting Started: framework/getting-started.md
+          - Architecture: framework/architecture.md
+          - Security Model: framework/security-model.md
+          - Configuration: framework/configuration.md
+          - Database: framework/database.md
+          - Gateway & API: framework/gateway.md
+          - Connectors: framework/connectors.md
+          - Threat Events: framework/threat-events.md
+          - API Reference: framework/api-reference.md
       - llm-valet: tools/llm-valet.md
       - mcp-probe: tools/mcp-probe.md
       - headroom: tools/headroom.md
       - hermes-tool-test-suite: tools/hermes-tool-test-suite.md
-      - dev-rig: tools/dev-rig.md
       - idn-analyzer: tools/idn-analyzer.md
-  - Apps:
-      - apps/index.md
-      - Jeli: apps/jeli.md
       - ADHD-OS: apps/adhd-os.md
-      - ConvoBox: apps/convobox.md
-  - Orchestration:
       - Briarios: orchestration/briarios.md
-  - Research:
       - Intelligence Delivery Network: research/intelligence-delivery-network.md
   - Contribute:
       - contribute/index.md
